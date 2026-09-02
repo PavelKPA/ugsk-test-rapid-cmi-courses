@@ -8,15 +8,16 @@ blocks:
             type: markdown
             filepath: test-opros/introduction/slide-1.md
             content: ""
+          - slideTitle: Slide 2
+            type: markdown
+            filepath: test-opros/introduction/slide-2.md
+            content: ""
         teamSSOEnabled: false
-        rangeosScenarioName: ""
-        rangeosScenarioUUID: ""
-        promptClassId: false
         ksats: []
     blockDescription: ""
 gitBranch: master
 remoteGitUrl: https://github.com/PavelKPA/ugsk-test-rapid-cmi-courses.git
-buildTime: 2026-08-14T11:12:13.188Z
+buildTime: 2026-09-02T10:03:30.187Z
 courseId: https://555444333/7a7ffc37-8f83-4273-8c33-8bb98ed838b4
 courseTitle: test opros
 courseDescription: test
