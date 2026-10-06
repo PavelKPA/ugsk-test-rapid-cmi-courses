@@ -1,6 +1,6 @@
 # ТЕСТОВЫЙ ОПРОСНИК
 
-пепере аокшаока1155
+Текст описание
 
 :::quiz{contentWidth="medium"}
 ```json
@@ -11,53 +11,90 @@
  "passingScore": 80,
  "questions": [
   {
-   "question": "1?",
-   "type": "multipleChoice",
+   "question": "Как вы оцениваете личный кабинет агента?",
+   "type": "selectAll",
    "typeAttributes": {
     "correctAnswer": "",
-    "grading": "exact",
+    "grading": "none",
     "options": [
      {
-      "text": "1",
+      "text": "Плохо",
       "correct": true
      },
      {
-      "text": "2",
-      "correct": false
+      "text": "Нормально",
+      "correct": true
      },
      {
-      "text": "3",
-      "correct": false
+      "text": "Отлично",
+      "correct": true
      }
     ]
    },
    "cmi5QuestionId": "4564_q1"
   },
   {
-   "question": "извинись",
-   "type": "freeResponse",
+   "question": "Использовали ли вы Виртуальный помощник?",
+   "type": "selectAll",
    "typeAttributes": {
-    "correctAnswer": "извините",
-    "grading": "exact"
+    "correctAnswer": "",
+    "grading": "none",
+    "options": [
+     {
+      "text": "Да, активно",
+      "correct": true
+     },
+     {
+      "text": "Да, но совсем немного",
+      "correct": true
+     },
+     {
+      "text": "Нет",
+      "correct": true
+     },
+     {
+      "text": "Не знаю что это",
+      "correct": true
+     }
+    ]
    },
    "cmi5QuestionId": "4564_q2"
   },
   {
-   "question": "скажи правду",
-   "type": "trueFalse",
+   "question": "Полезен ли был вам Виртуальный помощник",
+   "type": "selectAll",
    "typeAttributes": {
-    "correctAnswer": "True",
-    "grading": "exact"
+    "correctAnswer": "",
+    "grading": "none",
+    "options": [
+     {
+      "text": "Да, очень помог",
+      "correct": true
+     },
+     {
+      "text": "Совсем не помог",
+      "correct": true
+     },
+     {
+      "text": "Не пользовался",
+      "correct": true
+     }
+    ]
    },
    "cmi5QuestionId": "4564_q3"
+  },
+  {
+   "question": "Что по вашему мнению не хватает в личном кабинете больше всего?",
+   "type": "freeResponse",
+   "typeAttributes": {
+    "correctAnswer": "",
+    "grading": "none"
+   },
+   "cmi5QuestionId": "4564_q4"
   }
  ],
- "title": "Quiz",
+ "title": "Опрос об удовлетворенности",
  "rc5id": "20260814141001-306793a9-a3d4-40f7-96b5-8428e3ac2bb4"
 }
 ```
 :::
-
-
-
-<img alt="" title="Картинка" id="20260902130019-392a1212-b2fb-4fe8-8660-70f6fdbfb1b1" src="./Assets/Images/ЛК Агента подать заявку.jpg" />
