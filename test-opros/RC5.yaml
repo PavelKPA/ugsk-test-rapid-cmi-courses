@@ -14,26 +14,10 @@ blocks:
             content: ""
         teamSSOEnabled: false
         ksats: []
-      - auName: тест
-        dirPath: test-opros/test
-        slides:
-          - slideTitle: Слайд 1
-            filepath: test-opros/test/slajd-1.md
-            content: ""
-        lessonTheme:
-          blockPadding: none
-          contentWidth: none
-          defaultAlignment: left
-          defaultActivityAlignment: center
-        rangeosScenarioName: ""
-        rangeosScenarioUUID: ""
-        promptClassId: false
-        teamSSOEnabled: false
-        ksats: []
     blockDescription: ""
 gitBranch: master
 remoteGitUrl: https://github.com/PavelKPA/ugsk-test-rapid-cmi-courses.git
-buildTime: 2026-12-08T09:21:33.806Z
+buildTime: 2026-12-08T09:22:51.513Z
 courseId: https://555444333/7a7ffc37-8f83-4273-8c33-8bb98ed838b4
 courseTitle: test opros
 courseDescription: test
